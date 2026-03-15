@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f9f2e4;
+    color: #1a1208;
+    font-family: 'DM Sans', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-ink-900 text-cream-50 font-body font-medium px-5 py-2.5 border-2 border-ink-900 shadow-paper-sm hover:shadow-none hover:translate-x-0.5 hover:translate-y-0.5 transition-all duration-150 active:scale-95;
+  }
+  .btn-danger {
+    @apply bg-rose-500 text-white font-body font-medium px-4 py-2 border-2 border-ink-900 shadow-paper-sm hover:shadow-none hover:translate-x-0.5 hover:translate-y-0.5 transition-all duration-150 active:scale-95;
+  }
+  .btn-secondary {
+    @apply bg-cream-100 text-ink-900 font-body font-medium px-4 py-2 border-2 border-ink-900 shadow-paper-sm hover:shadow-none hover:translate-x-0.5 hover:translate-y-0.5 transition-all duration-150 active:scale-95;
+  }
+  .input-field {
+    @apply bg-cream-50 border-2 border-ink-800 px-4 py-2.5 font-body text-ink-900 placeholder-ink-700/40 focus:outline-none focus:border-amber-500 focus:shadow-paper-sm transition-all duration-150;
+  }
+  .card {
+    @apply bg-cream-50 border-2 border-ink-800 shadow-paper p-5 animate-slide-in;
+  }
+}
